@@ -1,0 +1,6 @@
+{
+  "appId": "com.nisha.aatma",
+  "appName": "NISHA Aatma",
+  "webDir": "www",
+  "android": { "allowMixedContent": true }
+}
